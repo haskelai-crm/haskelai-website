@@ -1,8 +1,25 @@
 import Link from "next/link";
+import { systemDesignUrl } from "@/lib/systemDesign";
 
 export default function Hero() {
   return (
-    <section className="hero-section relative pt-36 pb-20 md:pt-48 md:pb-24 px-6 overflow-hidden">
+    <section className="hero-section relative pt-28 pb-20 md:pt-36 md:pb-24 px-6 overflow-hidden">
+      <div className="relative z-10 mx-auto mb-8 flex max-w-7xl flex-col gap-3 rounded-xl border border-accent/20 bg-gradient-to-r from-[#e4f7f0] via-white to-[#f0edfa] px-4 py-3 shadow-e1 sm:px-5 sm:py-4 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <p className="mb-1 text-xs font-semibold text-accent">HaskelAI System Design Lab · Pro registration open</p>
+          <p className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-ink">
+            <strong className="text-base">Save 40% on Pro</strong>
+            <s className="text-xs text-ink-3">₹999/month</s>
+            <strong className="text-lg text-accent">₹599/month</strong>
+          </p>
+          <p className="text-xs leading-relaxed text-ink-2">
+            Join the waiting list soon to lock in your offer. Places are filling fast.
+          </p>
+        </div>
+        <a href={systemDesignUrl} className="inline-flex shrink-0 items-center justify-center rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white shadow-e1 transition-colors hover:bg-accent-2">
+          Register now ↗
+        </a>
+      </div>
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
         <div className="z-10 stagger">
           <p className="hero-badge eyebrow text-accent mb-6">Intelligent Software · Institution early access</p>

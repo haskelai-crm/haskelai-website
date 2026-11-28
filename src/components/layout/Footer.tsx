@@ -30,6 +30,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/products/system-design" className="hover:text-accent transition-colors">
+                System Design Lab
+              </Link>
+            </li>
+            <li>
               <Link href="/products" className="hover:text-accent transition-colors">
                 AI Intelligence
               </Link>

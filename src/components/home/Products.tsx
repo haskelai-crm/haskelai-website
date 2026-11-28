@@ -152,6 +152,18 @@ export default function Products() {
             </div>
           </FadeInSection>
         </div>
+        <FadeInSection delay={200}>
+          <div className="mt-10 flex flex-col gap-6 rounded-[var(--radius-xl)] border border-line bg-surface p-8 shadow-e1 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="eyebrow mb-2 text-accent">Interactive learning</p>
+              <h3 className="mb-2 text-2xl font-bold">HaskelAI System Design Lab</h3>
+              <p className="max-w-2xl text-ink-2">Build architectures, simulate traffic, and learn from practical feedback in a hands-on workspace.</p>
+            </div>
+            <Link href="/products/system-design" className="shrink-0 font-semibold text-accent hover:text-accent-2">
+              Explore System Design Lab →
+            </Link>
+          </div>
+        </FadeInSection>
       </div>
     </section>
   );

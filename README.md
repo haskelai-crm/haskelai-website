@@ -43,6 +43,28 @@ Remove-Item Env:NEXT_PUBLIC_BASE_PATH
 For a custom domain, configure it in **Settings > Pages** and configure its DNS,
 then rerun the workflow to rebuild with the updated base path.
 
+## System Design Lab
+
+The website lists the separate System Design Lab application at
+`/products/system-design` and links to `https://systemdesign.haskelai.in`.
+The current app source is in the sibling `system-design-fe` directory, with its
+account and data API in `system-design-be`. It is a separate Next.js server
+application that proxies `/api/*` to the backend. Publishing this static
+marketing website does not publish the lab or its API.
+
+The homepage registration banner and product page link to the lab's root URL,
+where the account menu opens the sign-in and create-account dialog. To activate
+the subdomain, deploy the frontend and backend together, add
+`systemdesign.haskelai.in` as a custom domain in the frontend host, and create
+the DNS record that host provides for `systemdesign`. The root `haskelai.in`
+domain remains attached to this GitHub Pages website.
+
+The banner advertises the Pro preregistration offer at ₹599/month (40% off the
+₹999/month list price, rounded to whole rupees). Keep this static copy aligned
+with the live lab pricing in **/admin → Pro launch**. Updating the lab's source
+defaults does not replace pricing already saved in its database, and existing
+waiting-list coupons keep the price promised when each person joined.
+
 ## Static hosting constraints
 
 GitHub Pages cannot run server actions, API routes, or runtime server rendering.

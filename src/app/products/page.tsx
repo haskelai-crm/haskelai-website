@@ -36,6 +36,21 @@ export default function ProductsPage() {
               <p className="text-ink-2">A modern learning platform designed for organizations, institutions, educators, and learners, powered by intelligent capabilities.</p>
             </Link>
           </FadeInSection>
+
+          <FadeInSection delay={300}>
+            <Link href="/products/system-design" className="block bg-surface border border-line rounded-[var(--radius-xl)] p-8 shadow-e1 hover:shadow-e2 lift transition-all h-full group">
+              <div className="w-12 h-12 rounded-lg bg-accent-soft text-accent flex items-center justify-center mb-6">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="4" r="2" strokeWidth="2" />
+                  <circle cx="4" cy="19" r="2" strokeWidth="2" />
+                  <circle cx="20" cy="19" r="2" strokeWidth="2" />
+                  <path d="m11 6-6 11m8-11 6 11M6 19h12" strokeWidth="2" strokeLinecap="round" />
+                </svg>
+              </div>
+              <h2 className="text-2xl font-bold mb-4 group-hover:text-accent transition-colors">HaskelAI System Design Lab</h2>
+              <p className="text-ink-2">An interactive learning workspace to build architectures, simulate traffic, and improve through feedback.</p>
+            </Link>
+          </FadeInSection>
         </div>
       </div>
     </main>
