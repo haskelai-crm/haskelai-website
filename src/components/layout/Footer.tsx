@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CurrentYear from "./CurrentYear";
 
 export default function Footer() {
   return (
@@ -88,7 +89,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto pt-8 border-t border-line text-sm text-ink-3 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p>&copy; 2026 HaskelAI. All rights reserved.</p>
+        <p>&copy; <CurrentYear /> HaskelAI. All rights reserved.</p>
         <div className="flex gap-4">
           <Link href="#" className="hover:text-ink transition-colors">
             Privacy Policy
